@@ -9,13 +9,14 @@ Code    Description
 11      Waiting List
 12      Booked
 13      Planned
-21      Emergency Care Department which is categorized 
-        into three
-        1. Major ECD - Must be 24/7 services
-        2. Mono-speciality ECD is a consultant with designated accomodation for the receiption of PATIENTS could ne arriving by Emergency Ambulance
-        3. Urgent Treatment Centre: Open at least 12 hours every day, and offer appointment which can be booked via NHS 11 services
+21      Emergency: Emergency Care Department or dental casualty department of the provider
+
+        Note: an Emergency Care Department (ECD) is one of three types:
+        1. Major ECD: consultant-led, open 24/7
+        2. Single-specialty ECD: e.g. eye casualty
+        3. Urgent Treatment Centre: open at least 12 hours a day, bookable via NHS 111
 22      Request for immediate admission
-23      Emergency admission - Bed Bereau
+23      Emergency admission - Bed Bureau
 24      Consultant Clinic
 
 More codes can be found here - https://www.datadictionary.nhs.uk/attributes/admission_method.html
@@ -68,3 +69,19 @@ Delen classifications browser
 The NHS Classifications Browser allows you to browse and search the ICD-10 and OPCS-4 statistical classifications and contains links to the current NHS England National Clinical Coding Standards. It is updated with each release of the ICD-10 or OPCS-4 classifications or the National Clinical Coding Standards.
 
 The UK OPCS Classification of intervention and procedures (OPCS-4) is an NHS  approved and mandated information standard published under section 250 of the Health and Social Care Act 2012. OPCS-4 is updated every 3 years with formal notificationof an update issued through an information Standard notice including publication of key supporting documents such as a summary of core changes for a given release. The updated version is 4.11
+
+ICD-10
+This is the World Health Organization classification of diagnoses. Hospitals use it to code why a patient is treated.
+
+This project code F70-F79
+F70 - Mild mental retardation
+F71 - Moderate mental retardation
+F72 - Severe mental retardation
+F73 - Profound mental retardation
+F78 - Other mental retardation
+F79 - Unspecified Mental retardation
+
+
+Differences and Comparsim between SNOMED vs ICD-10/OPCS
+SNOMED is a detailed clinical terminology for recording patient care at the point of entry, whereas ICD-10 (diagnoses) and OPCS- (Procedures) and statistical classifications used in the UK for hospital reporting, funding and national statistics
+
