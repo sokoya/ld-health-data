@@ -1,0 +1,12 @@
+# Raw NHS downloads: large, and anyone can re-download them
+data/
+*.csv
+!output/ldhc_icb_summary.csv
+
+# Large generated file
+output/ldhc_practice_clean.csv
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/

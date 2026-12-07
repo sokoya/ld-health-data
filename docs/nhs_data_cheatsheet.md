@@ -1,4 +1,5 @@
 1. NHS Data Model and Dictionary
+
 The NHS Data Model and Dictionary provides a reference point for approved information standards notices to support Health care activities within the NHS. It is maintained and published by digital.nhs.uk
 
 The admission method is well explained on the NHS Data Model and Dictionary website. Admission method is the method of admission to a Hospital Provider Spell ( Is the total continous stay of a PATIENT using a Hospital bed on premises controlled by a Health Care Provider during which medical care is the responsibility of one or more CONSULTANTS, or the PATIENT is receiving care under one or more Nursing episodes or widwife Episodes ina WARD).
@@ -21,8 +22,7 @@ Code    Description
 
 More codes can be found here - https://www.datadictionary.nhs.uk/attributes/admission_method.html
 
-
-Hospital Episode Statistics (HES)
+2. Hospital Episode Statistics (HES)
 This is a curated data product containing details about admissions, outpatient appointments and historical accident and emergency attendances at NHS hospitals in England.
 
 HES provides data for the purpose of healthcare analysis to the NHS, government and others including:
@@ -39,7 +39,6 @@ HES provides data for the purpose of healthcare analysis to the NHS, government 
 Through the increasing multiple use of HES the ongoing benefits provided by such a clearly defined data product is clear.
 
 HES can be used for:
-
 - monitoring trends and patterns in NHS hospital activity
 - assessing effective delivery of care 
 - supporting local service planning
@@ -49,7 +48,7 @@ HES can be used for:
 - determining fair access to health care
 - developing, monitoring and evaluating government policy
 - supporting NHS and parliamentary accountability
-national policy making
+- national policy making
 - benchmarking performance against other hospital providers or ICBs 
 - academic research
 - analysing service usage and planning change
@@ -64,7 +63,7 @@ HES does not include all mental health specific hospital activity, as Mental Hea
 Take out from HES: an episode is a continuous period of care under one consultant at a single hospital, while a spell is the full continuous stay at a single hospital from admission to discharge or death.
 
 
-Delen classifications browser
+3. Delen classifications browser
 
 The NHS Classifications Browser allows you to browse and search the ICD-10 and OPCS-4 statistical classifications and contains links to the current NHS England National Clinical Coding Standards. It is updated with each release of the ICD-10 or OPCS-4 classifications or the National Clinical Coding Standards.
 
@@ -84,4 +83,22 @@ F79 - Unspecified Mental retardation
 
 Differences and Comparsim between SNOMED vs ICD-10/OPCS
 SNOMED is a detailed clinical terminology for recording patient care at the point of entry, whereas ICD-10 (diagnoses) and OPCS- (Procedures) and statistical classifications used in the UK for hospital reporting, funding and national statistics
+
+Features            SNOMED UK                                   ICD-10                                      OPCS-4
+
+Primary Job         Direct patient care, EHR Notes, clinical    Diagnosis classification for                Procedure and            
+                    decision support                            statistics,epidemology and reporting        intervention classification
+                                                                                                            for hospital activity and funding
+
+Who Enters It       Clinicians at the point of care             Clinical coders, ususally post-discharge    Clinical orders usually
+                                                                notes                                       discharge from notes
+
+Granularity         Very fine-grained; covers symptoms,         Coarser, mutually exclusive buckets         Structured procedures  
+                    findings, diagnoses, procedures and more    grouped into chapters                       categories - current version
+                                                                                                            OPCS4.10
+                                                                                                
+Code Format         Numeric concepts (eg. 85189001 = acute      Alphanumeric (eg K351 = acute appendictis)  Alphanumeric (eg HO1 =
+                    appendictis)                                                                            emergency excision of appendix)
+
+Update Cadence      Updated frequently (typically twice a year) Updated periodically: ICD-11 is the newer   Updated every three years
 
