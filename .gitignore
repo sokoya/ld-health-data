@@ -1,2 +1,10 @@
 .DS_Store
 .DS_Store
+
+# raw NHS data (download from NHS England)
+learning-disabilities-*.csv
+
+# Jupyter / Anaconda clutter
+.ipynb_checkpoints/
+.virtual_documents/
+anaconda_projects/

@@ -1,5 +1,35 @@
 # Known issues (generated)
 
+## April 2026
+- Practices submitting: 5,830. Non-submitting practices are absent, so ICB totals undercount both register and checks.
+- ICBs: 35, Sub-ICBs: 105.
+- Suppressed cells ('*'): 12 of 87,450 (0.01%). Treated as missing (lowers small-practice totals slightly).
+- England coverage, financial year to date: 3.7% of the 14+ register.
+
+## May 2026
+- Practices submitting: 6,095. Non-submitting practices are absent, so ICB totals undercount both register and checks.
+- ICBs: 36, Sub-ICBs: 106.
+- Suppressed cells ('*'): 18 of 91,425 (0.02%). Treated as missing (lowers small-practice totals slightly).
+- England coverage, financial year to date: 7.9% of the 14+ register.
+
+## June 2026
+- Practices submitting: 6,099. Non-submitting practices are absent, so ICB totals undercount both register and checks.
+- ICBs: 36, Sub-ICBs: 106.
+- Suppressed cells ('*'): 24 of 91,485 (0.03%). Treated as missing (lowers small-practice totals slightly).
+- England coverage, financial year to date: 13.7% of the 14+ register.
+
+## July 2026
+- Practices submitting: 6,099. Non-submitting practices are absent, so ICB totals undercount both register and checks.
+- ICBs: 36, Sub-ICBs: 106.
+- Suppressed cells ('*'): 40 of 91,485 (0.04%). Treated as missing (lowers small-practice totals slightly).
+- England coverage, financial year to date: 20.1% of the 14+ register.
+
+## August 2026
+- Practices submitting: 6,096. Non-submitting practices are absent, so ICB totals undercount both register and checks.
+- ICBs: 36, Sub-ICBs: 106.
+- Suppressed cells ('*'): 60 of 91,440 (0.07%). Treated as missing (lowers small-practice totals slightly).
+- England coverage, financial year to date: 25.3% of the 14+ register.
+
 ## September 2026
 - Practices submitting: 6,094. Non-submitting practices are absent, so ICB totals undercount both register and checks.
 - ICBs: 36, Sub-ICBs: 106.
