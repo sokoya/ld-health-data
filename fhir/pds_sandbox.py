@@ -21,5 +21,5 @@ name, status = current_name(p["name"])
 full = " ".join(name.get("prefix", []) + name.get("given", []) + [name.get("family", "")])
 print("Name:", full, f"[{status}]")
 # print("Name details:", name)
-# print("Name:", p["name"][0])
+# print("Name:", p["name"][0]) LM23GTF
 print("Born:", p.get("birthDate"), "| Gender:", p.get("gender"))

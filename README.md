@@ -55,6 +55,12 @@ See [`output/known_issues.md`](output/known_issues.md). The main ones:
 - Checks done at a PCN hub and recorded outside the practice are not counted.
 - ICB boundaries changed on 1 April 2026, so this data does not line up directly with earlier years at ICB level.
 
+## FHIR demo: reasonable adjustment gaps
+
+This client reads synthetic FHIR records for 20 patients, finds the 9 with a SNOMED-coded learning disability (110359009), and lists the 6 who have no reasonable adjustment recorded. Without that record, other clinicians can't see that someone needs, for example, a longer appointment or easy read letters, so the person risks care that doesn't meet their needs.
+
+Synthetic data only. Run: `python fhir/make_synthetic_patients.py` then `python fhir/ra_flag_client.py`
+
 ## Author
 
 Philip, MSc Data Science and AI (University of Hull).
