@@ -61,6 +61,23 @@ This client reads synthetic FHIR records for 20 patients, finds the 9 with a SNO
 
 Synthetic data only. Run: `python fhir/make_synthetic_patients.py` then `python fhir/ra_flag_client.py`
 
+
+## Year-end coverage forecast (March 2027)
+
+**Method.** A deliberately simple baseline. Last year, England coverage rose from 31.3% (September 2025) to 79.8% (March 2026), a ratio of 2.55. Each ICB's September 2026 coverage is multiplied by that ratio to forecast March 2027. The band uses the 10th and 90th percentile of the same ratio calculated for each of the 30 ICBs whose code did not change in April 2026 (2.37 to 2.83).
+
+**What it shows.**
+Model Answers
+England is forecast to reach about 79.4% by March 2027 (band 73.9–88.0%), in line with last year's 79.8%, because September coverage is identical to last year (31.2% vs 31.3%) and most checks happen between January and March. Essex is the clearest risk at about 60.4%: even the top of its band (67.0%) is well below England, so it is unlikely to catch up without extra action, and Shropshire (62.3%) is close behind. The band reflects how much ICBs differed last year, not year-to-year uncertainty, so it should guide where to look rather than be treated as a precise prediction. Humber and Northyorkshire, Cornwall, Cheshire looks to be on the accurate projection.
+
+**Limitations.**
+- One year of history only. The band shows variation *between* ICBs, not year-to-year uncertainty, so it is not a confidence interval.
+- Essex and the other 5 ICBs created in April 2026 have no history under their new codes; their forecast uses the England ratio.
+- Assumes 2026-27 follows last year's seasonal shape, including the January–March surge.
+
+Run: `python forecast_ldhc.py` (needs the Sep 2025, Mar 2026 and Sep 2026 CSVs).
+Output: `output/icb_forecast_mar2027.csv`, `output/icb_forecast_mar2027.png`
+
 ## Author
 
 Philip, MSc Data Science and AI (University of Hull).
