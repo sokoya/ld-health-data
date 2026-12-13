@@ -1,0 +1,37 @@
+ICB_CODE,ICB_NAME,sep26_pct,forecast_mar27_pct,low_pct,high_pct,code_unchanged
+QWO,NHS West Yorkshire Integrated Care Board,37.7,96.1,89.4,100.0,True
+QHL,NHS Birmingham and Solihull Integrated Care Board,37.3,95.0,88.4,100.0,True
+QKK,NHS South East London Integrated Care Board,36.7,93.4,86.9,100.0,True
+Z9B2Z,NHS West and North London Integrated Care Board,36.1,92.0,85.6,100.0,False
+QK1,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",36.0,91.8,85.4,100.0,True
+QMF,NHS North East London Integrated Care Board,34.2,87.2,81.1,96.7,True
+QOP,NHS Greater Manchester Integrated Care Board,34.1,87.0,81.0,96.5,True
+QVV,NHS Dorset Integrated Care Board,33.1,84.2,78.4,93.4,True
+QSL,NHS Somerset Integrated Care Board,32.3,82.3,76.6,91.3,True
+QT1,NHS Nottingham and Nottinghamshire Integrated Care Board,32.3,82.3,76.6,91.3,True
+S0E4D,NHS Thames Valley Integrated Care Board,31.9,81.4,75.7,90.3,False
+QJM,NHS Lincolnshire Integrated Care Board,31.4,80.0,74.4,88.7,True
+QUA,NHS Black Country Integrated Care Board,31.3,79.8,74.3,88.5,True
+QYG,NHS Cheshire and Merseyside Integrated Care Board,31.2,79.5,74.0,88.2,True
+QT6,NHS Cornwall and the Isles of Scilly Integrated Care Board,31.2,79.4,73.9,88.1,True
+QOQ,NHS Humber and North Yorkshire Integrated Care Board,31.1,79.4,73.8,88.0,True
+QHM,NHS North East and North Cumbria Integrated Care Board,30.6,78.0,72.6,86.5,True
+S1Y5D,NHS Central East Integrated Care Board,30.4,77.3,72.0,85.8,False
+T6Y0W,NHS Norfolk and Suffolk Integrated Care Board,30.3,77.3,71.9,85.7,False
+QWE,NHS South West London Integrated Care Board,29.9,76.2,70.9,84.6,True
+QF7,NHS South Yorkshire Integrated Care Board,29.7,75.7,70.5,84.0,True
+QNC,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,29.5,75.1,69.9,83.3,True
+QRL,NHS Hampshire and Isle of Wight Integrated Care Board,29.4,75.0,69.8,83.2,True
+QWU,NHS Coventry and Warwickshire Integrated Care Board,29.2,74.3,69.1,82.4,True
+QR1,NHS Gloucestershire Integrated Care Board,29.0,73.9,68.8,82.0,True
+QGH,NHS Herefordshire and Worcestershire Integrated Care Board,28.8,73.3,68.2,81.3,True
+QKS,NHS Kent and Medway Integrated Care Board,28.2,71.8,66.8,79.6,True
+QUY,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",28.1,71.7,66.7,79.5,True
+QOX,"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",27.9,71.2,66.2,78.9,True
+S9B9J,NHS Surrey and Sussex Integrated Care Board,27.7,70.6,65.7,78.3,False
+QE1,NHS Lancashire and South Cumbria Integrated Care Board,27.4,69.8,64.9,77.4,True
+QPM,NHS Northamptonshire Integrated Care Board,26.4,67.2,62.5,74.5,True
+QJK,NHS Devon Integrated Care Board,26.0,66.3,61.7,73.5,True
+QJ2,NHS Derby and Derbyshire Integrated Care Board,26.0,66.2,61.6,73.4,True
+QOC,"NHS Shropshire, Telford and Wrekin Integrated Care Board",24.4,62.3,57.9,69.1,True
+D7T5G,NHS Essex Integrated Care Board,23.7,60.4,56.2,67.0,False
